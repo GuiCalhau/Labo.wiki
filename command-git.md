@@ -1,6 +1,7 @@
 ### Cloner le dépôt
 `git clone https://github.com/GuiCalhau/Labo.git`
 
+
 ### voir les diffèrents connexion
 `git remote -v`
 
@@ -16,3 +17,5 @@
 `git commit -m “”`
 
 `git push`
+
+λ git clone https://github.com/NicolasGlassey/Labo.git
