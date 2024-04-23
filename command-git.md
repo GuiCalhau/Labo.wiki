@@ -1,7 +1,7 @@
-### ## Cloner le dépôt
+### Cloner le dépôt
 `git clone https://github.com/GuiCalhau/Labo.git`
 
-### ## voir les diffèrents connexion
+### voir les diffèrents connexion
 `git remote -v`
 
 ## Ajouter la connexion avec le upstream 
