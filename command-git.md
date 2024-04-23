@@ -15,6 +15,9 @@ récupérer les ajout/modification dans le upstream
 `git pull upstream main`
 
 Ajouter mes modification/ajout dans mon répertoire 
+
 `git add .`
+
 `git commit -m “(titre pour le push)”`
+
 `git push`
