@@ -58,9 +58,11 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
-```git add .
 ```
-```git status
+git add .
+```
+```
+git status
 ```
 ```bash
 On branch main
@@ -71,7 +73,8 @@ Changes to be committed:
   (use "git restore --staged <file>..." to unstage)
         new file:   help.html
 ```
-```git commit -m “”
+```
+git commit -m “”
 ```
 ```bash
 [main f0a84e8] add help page
