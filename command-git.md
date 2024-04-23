@@ -1,6 +1,5 @@
 ## Fork
-![image](https://github.com/GuiCalhau/Labo/assets/143067789/371b2063-51fc-4be2-920c-fc7831537afb)
-
+![image](https://github.com/GuiCalhau/Labo/assets/143067789/fe2e3c70-9d47-4ea0-a104-3697e9420c45)
 
 ## Cloner le dépôt
 `git clone https://github.com/GuiCalhau/Labo.git`
