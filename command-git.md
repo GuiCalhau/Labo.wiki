@@ -11,8 +11,6 @@
 `git pull upstream main`
 
 ### Ajouter mes modification/ajout dans mon répertoire 
-git add .
-
+`git add .
 git commit -m “”
-
-git push
+git push`
